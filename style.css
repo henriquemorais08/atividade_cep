@@ -1,0 +1,65 @@
+body{
+    font-size: Arial, sans-serif;
+    background-color: rgb(216, 216, 216);
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+
+.todocard{ 
+    width: 30%;
+    padding: 30px;
+    background-color: rgb(235, 235, 235);
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0.1);
+
+}
+
+input{
+    width: 70%;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button{
+    padding: 8px 16px;
+    background-color: #ffffff;
+  color: rgb(0, 0, 0);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  margin-left: 6px;
+  border: 1px solid #ccc;
+
+}
+
+
+
+
+#msgErro{
+    background-color: #fff3cd;
+    border: 1px solid #ffc107;
+    border-radius: 6px;
+    padding: 10px;
+    margin-top: 16px;
+    color: #856404;
+}
+.escondido{
+    display: none;
+}
+
+
+
+#Resultado p {
+    margin: 5px 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+
+}
