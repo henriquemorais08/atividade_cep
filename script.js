@@ -5,10 +5,10 @@ const msgErro = document.getElementById('msgErro');
 
 async function buscarCep() {
     
-    const cep = campoBusca.value.replace(/\D/g, '');
+    const cep = campoBusca.value.replace('-', '');
 
-    if (cep.length !== 8) {
-        alert('Digite um CEP válido com 8 números!');
+     if (cep == "" || cep.length != 8) {
+        alert('Digite um CEP válido');
         return;
     }
 
@@ -38,6 +38,7 @@ async function buscarCep() {
 }
 
 btnBuscar.addEventListener('click', buscarCep);
+
 campoBusca.addEventListener('keypress', (e) => {
     if (e.key === 'Enter') buscarCep();
 });
