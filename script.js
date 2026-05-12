@@ -7,19 +7,10 @@ async function buscarCep() {
     
     const cep = campoBusca.value.replace('-', '');
 
-     if (cep == "" || cep.length != 8) {
-        alert('Digite um CEP válido');
-        return;
-    }
-
     try {
        
         const resposta = await fetch(`https://viacep.com.br/ws/${cep}/json/`);
         const dados = await resposta.json();
-
-       
-        if (dados.erro) throw new Error('CEP inexistente');
-
     
       
         document.getElementById('cepID').textContent = dados.cep;
